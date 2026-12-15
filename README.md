@@ -20,6 +20,13 @@ A local Python/Flask utility for reviewing large mixed-media folders in randomiz
 
 - [Repository](https://github.com/AdamFlores1/Random-File-Viewer)
 
+### [Rushes](https://github.com/AdamFlores1/Rushes)
+
+A local-first video tool that turns a folder of clips into chronological, size-capped reels, with a browser cutting room that probes, verifies, plans, and splices clips without uploading anything, plus a Python/FFmpeg engine that stream-copies when safe and re-encodes when a boundary check fails. Includes automated tests and CI.
+
+- [Repository](https://github.com/AdamFlores1/Rushes)
+- [Demo and usage](https://github.com/AdamFlores1/Rushes#readme)
+
 ### [Leyborn](https://the-adam-flores.itch.io/leyborn)
 
 A Godot top-down action RPG in active development, with manual combat, companion hatching, and branching progression.

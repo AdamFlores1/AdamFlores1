@@ -52,7 +52,7 @@ A browser-based character collection and gacha simulator built as a hobby projec
 
 Currently working with:
 
-Python · JavaScript · HTML/CSS · GDScript · Godot · Flask · SQLite · Git/GitHub · Chrome Extensions (Manifest V3) · FFmpeg
+Python · JavaScript · HTML/CSS · GDScript · Godot · Flask · SQLite · Git/GitHub · Chrome Extensions (Manifest V3) ·
 
 ## Education
 

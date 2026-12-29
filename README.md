@@ -2,7 +2,7 @@
 
 Software development student based in Thessaloniki, Greece.
 
-I build practical software tools, browser extensions, and games, with an emphasis on testing, safe state changes, and maintainable behavior.
+I build practical software tools that make my life easier and my work more productive. My current major projects are: Making a game, and building an AI
 
 ## Featured projects
 

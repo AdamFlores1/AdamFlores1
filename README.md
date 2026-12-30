@@ -16,7 +16,7 @@ Software development student building practical applications, desktop tools, and
 
 ## Technologies
 
-Python · JavaScript · HTML / CSS · C# · GDScript · Flask · SQLite · FFmpeg · Godot · Docker · PowerShell · GitHub Actions
+Python · TypeScript · JavaScript · HTML / CSS · C# · GDScript · Flask · SQLite · FFmpeg · Godot · Docker · PowerShell · GitHub Actions
 
 ## Education
 

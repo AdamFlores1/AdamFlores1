@@ -3,202 +3,107 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101311">
-  <meta name="description" content="Adam Flores — software development student building practical software, desktop tools, browser applications, and automation.">
+  <meta name="theme-color" content="#160e2b">
+  <meta name="description" content="Ioannis Floros, IT student in Thessaloniki. Desktop tools, browser extensions and web apps.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Adam Flores — Software Developer">
-  <meta property="og:description" content="Selected software projects, tools, and experiments by Adam Flores.">
+  <meta property="og:title" content="Ioannis Floros">
+  <meta property="og:description" content="Desktop tools, browser extensions and web apps.">
   <meta property="og:url" content="https://adamflores1.github.io/AdamFlores1/">
-  <meta property="og:image" content="https://adamflores1.github.io/AdamFlores1/assets/portfolio-preview.svg">
+  <meta property="og:image" content="https://adamflores1.github.io/AdamFlores1/assets/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <title>Adam Flores — Software Developer</title>
+  <title>Ioannis Floros | Software projects</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div class="page-noise" aria-hidden="true"></div>
+  <a class="skip-link" href="#projects">Skip to projects</a>
 
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="#top" aria-label="Adam Flores, home"><span class="brand-mark">A</span><span>adamflores<span class="brand-dot">.</span></span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
-        <span></span><span></span>
-      </button>
-      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
-        <a href="#toolkit">Toolkit</a>
-        <a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
-      </nav>
-    </div>
+  <header class="wrap intro">
+    <h1>Ioannis Floros</h1>
+    <p>I study IT in Thessaloniki and build desktop tools, browser extensions and web apps.</p>
+    <nav class="links" aria-label="Contact and profile">
+      <a href="mailto:adamjohnflores@gmail.com">Email me</a>
+      <a href="https://github.com/AdamFlores1">GitHub</a>
+      <a href="#about">About</a>
+    </nav>
   </header>
 
-  <main id="main">
-    <section class="hero container" id="top">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span> SOFTWARE DEVELOPMENT · SELECTED WORK</p>
-        <h1>Building useful things.<br><span>Making ideas work.</span></h1>
-        <p class="hero-description">I'm Adam — a software development student who enjoys turning practical problems into thoughtful applications, desktop tools, and automation.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
-          <a class="button button-quiet" href="https://github.com/AdamFlores1" target="_blank" rel="noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="hero-note"><span class="availability-dot"></span> Focused on building, testing, and improving useful software.</div>
-      </div>
+  <main class="wrap">
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
 
-      <div class="hero-art" role="img" aria-label="A visual overview of a software project workflow">
-        <div class="art-orbit orbit-one"></div>
-        <div class="art-orbit orbit-two"></div>
-        <div class="art-core"><span>AF</span></div>
-        <div class="art-label label-top"><span class="label-index">01</span> THINK</div>
-        <div class="art-label label-right"><span class="label-index">02</span> BUILD</div>
-        <div class="art-label label-bottom"><span class="label-index">03</span> REFINE</div>
-        <div class="art-caption"><span class="caption-square"></span><span>IDEA → IMPLEMENTATION</span></div>
-      </div>
-      <div class="hero-scroll" aria-hidden="true"><span></span> SCROLL TO EXPLORE</div>
-    </section>
-
-    <section class="work-section section-pad" id="work">
-      <div class="container">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow"><span class="eyebrow-line"></span> 01 / SELECTED WORK</p>
-            <h2>Projects with a <span>purpose.</span></h2>
-          </div>
-          <p class="section-intro">A selection of applications and tools I've built. Each one starts with a problem and is shaped through implementation, testing, and iteration.</p>
-        </div>
-
-        <div class="project-grid">
-          <article class="project-card project-card-featured">
-            <div class="project-topline"><span class="project-number">01</span><span class="project-type">VIDEO TOOLING</span><span class="project-arrow" aria-hidden="true">↗</span></div>
-            <div class="project-symbol symbol-rushes" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-            <h3>Rushes</h3>
-            <p class="project-summary">A local-first video tool that turns folders of footage into chronological, size-capped reels. Includes a browser cutting room and a Python / FFmpeg engine.</p>
-            <ul class="tag-list"><li>Python</li><li>FFmpeg</li><li>JavaScript</li><li>Local-first</li></ul>
-            <div class="project-links"><a href="https://github.com/AdamFlores1/Rushes" target="_blank" rel="noreferrer">Repository <span aria-hidden="true">↗</span></a><a href="https://github.com/AdamFlores1/Rushes#readme" target="_blank" rel="noreferrer">Demo &amp; usage <span aria-hidden="true">↗</span></a></div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-topline"><span class="project-number">02</span><span class="project-type">WINDOWS INTEGRATION</span><span class="project-arrow" aria-hidden="true">↗</span></div>
-            <div class="project-symbol symbol-bridge" aria-hidden="true"><span></span><span></span><span></span></div>
-            <h3>Spotify Wallpaper Bridge</h3>
-            <p class="project-summary">Connects Wallpaper Engine visuals with Spotify Desktop through a local Windows helper and a Spicetify extension.</p>
-            <ul class="tag-list"><li>C# / .NET</li><li>TypeScript</li><li>Windows</li><li>Spicetify</li></ul>
-            <div class="project-links"><a href="https://github.com/AdamFlores1/spotify-wallpaper-bridge" target="_blank" rel="noreferrer">Repository <span aria-hidden="true">↗</span></a><a href="https://github.com/AdamFlores1/spotify-wallpaper-bridge/releases" target="_blank" rel="noreferrer">Releases <span aria-hidden="true">↗</span></a></div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-topline"><span class="project-number">03</span><span class="project-type">CHROME EXTENSION</span><span class="project-arrow" aria-hidden="true">↗</span></div>
-            <div class="project-symbol symbol-bookmark" aria-hidden="true"><span></span></div>
-            <h3>Bookmark Sorter</h3>
-            <p class="project-summary">A Chrome extension for rule-based bookmark organization, with preview-before-apply sorting, backup, and recovery tools.</p>
-            <ul class="tag-list"><li>JavaScript</li><li>Manifest V3</li><li>Browser APIs</li></ul>
-            <div class="project-links"><a href="https://adamflores1.github.io/bookmark-sorter-site/" target="_blank" rel="noreferrer">Project website <span aria-hidden="true">↗</span></a><a href="https://chromewebstore.google.com/detail/bookmark-sorter/kohginbaabfelhejdgihbfbagfllankb?hl=en" target="_blank" rel="noreferrer">Chrome Web Store <span aria-hidden="true">↗</span></a></div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-topline"><span class="project-number">04</span><span class="project-type">PYTHON APPLICATION</span><span class="project-arrow" aria-hidden="true">↗</span></div>
-            <div class="project-symbol symbol-viewer" aria-hidden="true"><span></span><span></span><span></span></div>
-            <h3>Random File Viewer</h3>
-            <p class="project-summary">A local utility for reviewing large mixed-media folders in randomized order, with persistent progress and deliberately conservative file operations.</p>
-            <ul class="tag-list"><li>Python</li><li>Flask</li><li>Filesystem safety</li></ul>
-            <div class="project-links"><a href="https://github.com/AdamFlores1/Random-File-Viewer" target="_blank" rel="noreferrer">Repository <span aria-hidden="true">↗</span></a></div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-topline"><span class="project-number">05</span><span class="project-type">WEB APPLICATION</span><span class="project-arrow" aria-hidden="true">↗</span></div>
-            <div class="project-symbol symbol-chaos" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-            <h3>Chaos Familiar</h3>
-            <p class="project-summary">A browser-based character collection and gacha simulator, exploring weighted selection, pity systems, persistent state, and collection management.</p>
-            <ul class="tag-list"><li>JavaScript</li><li>Web UI</li><li>State management</li></ul>
-            <div class="project-links"><a href="https://github.com/AdamFlores1/ChaosFamiliar-Public" target="_blank" rel="noreferrer">Public repository <span aria-hidden="true">↗</span></a><a href="https://chaos-familiar.onrender.com" target="_blank" rel="noreferrer">Hosted version <span aria-hidden="true">↗</span></a></div>
-          </article>
-
-          <article class="project-card project-card-build">
-            <div class="project-topline"><span class="project-number">06</span><span class="project-type">BUILD AUTOMATION</span><span class="project-arrow" aria-hidden="true">↗</span></div>
-            <div class="project-symbol symbol-build" aria-hidden="true"><span></span><span></span><span></span></div>
-            <h3>Aseprite Windows Build Tooling</h3>
-            <p class="project-summary">Two Windows build projects focused on reproducible dependencies, pinned assets, checksum verification, and validation.</p>
-            <ul class="tag-list"><li>PowerShell</li><li>Docker</li><li>Build automation</li></ul>
-            <div class="project-links"><a href="https://github.com/AdamFlores1/aseprite-windows-native-build" target="_blank" rel="noreferrer">Native builder <span aria-hidden="true">↗</span></a><a href="https://github.com/AdamFlores1/aseprite-windows-docker-build" target="_blank" rel="noreferrer">Docker builder <span aria-hidden="true">↗</span></a></div>
-          </article>
-        </div>
-        <div class="more-work"><span>More experiments and source code</span><a href="https://github.com/AdamFlores1?tab=repositories" target="_blank" rel="noreferrer">Browse all public repositories <span aria-hidden="true">↗</span></a></div>
-      </div>
-    </section>
-
-    <section class="about-section section-pad" id="about">
-      <div class="container about-layout">
+      <article class="project">
+        <a class="shot" href="https://github.com/AdamFlores1/Rushes#readme">
+          <img src="assets/rushes.webp" width="1200" height="750" alt="Rushes after splicing five sample clips into four reels">
+        </a>
         <div>
-          <p class="eyebrow"><span class="eyebrow-line"></span> 02 / ABOUT</p>
-          <h2>Curiosity, turned<br>into <span>working software.</span></h2>
+          <h3>Rushes</h3>
+          <p>Turns a folder of short clips into reels, sorted by recording time and kept under a size limit. Nothing is uploaded.</p>
+          <p class="stack">Browser app in JavaScript, plus a Python and FFmpeg engine for large batches.</p>
+          <p class="links"><a href="https://github.com/AdamFlores1/Rushes#readme">Watch the demo</a><a href="https://github.com/AdamFlores1/Rushes">Rushes code</a></p>
         </div>
-        <div class="about-copy">
-          <p class="about-lead">I’m a software development student interested in building useful applications, automation, and practical desktop and web tools.</p>
-          <p>I enjoy taking an idea from an initial problem through implementation, testing, packaging, and documentation. I value software that is understandable, dependable, and respectful of the people using it.</p>
-          <p>My current learning interests include Python, application development, and AI / machine learning.</p>
-          <a class="text-link" href="https://github.com/AdamFlores1" target="_blank" rel="noreferrer">A little more about my work on GitHub <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </section>
+      </article>
 
-    <section class="toolkit-section section-pad" id="toolkit">
-      <div class="container">
-        <div class="section-heading section-heading-compact">
-          <div>
-            <p class="eyebrow"><span class="eyebrow-line"></span> 03 / TOOLKIT</p>
-            <h2>Tools I work <span>with.</span></h2>
-          </div>
-          <p class="section-intro">A practical toolkit built through coursework and hands-on projects. I keep expanding it as new problems call for new approaches.</p>
-        </div>
-        <div class="toolkit-grid">
-          <div class="toolkit-group"><span class="toolkit-index">A</span><h3>Languages</h3><div class="tool-pills"><span>Python</span><span>JavaScript</span><span>HTML &amp; CSS</span><span>C#</span><span>GDScript</span></div></div>
-          <div class="toolkit-group"><span class="toolkit-index">B</span><h3>Development</h3><div class="tool-pills"><span>Flask</span><span>SQLite</span><span>Chrome Extensions</span><span>Git &amp; GitHub</span><span>GitHub Actions</span></div></div>
-          <div class="toolkit-group"><span class="toolkit-index">C</span><h3>Tools &amp; platforms</h3><div class="tool-pills"><span>FFmpeg</span><span>Godot</span><span>PowerShell</span><span>Docker</span><span>Windows</span></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="education-section section-pad">
-      <div class="container education-row">
+      <article class="project">
+        <a class="shot shot-icon" href="https://chromewebstore.google.com/detail/bookmark-sorter/kohginbaabfelhejdgihbfbagfllankb">
+          <img src="assets/bookmark-sorter.webp" width="600" height="600" loading="lazy" alt="Bookmark Sorter icon">
+        </a>
         <div>
-          <p class="eyebrow"><span class="eyebrow-line"></span> 04 / EDUCATION</p>
-          <h2>Currently <span>learning.</span></h2>
+          <h3>Bookmark Sorter</h3>
+          <p>A published Chrome extension that files bookmarks using your own rules. You preview every move first and can undo a sort.</p>
+          <p class="stack">JavaScript, Manifest V3.</p>
+          <p class="links"><a href="https://chromewebstore.google.com/detail/bookmark-sorter/kohginbaabfelhejdgihbfbagfllankb">Get it from the Chrome Web Store</a><a href="https://adamflores1.github.io/bookmark-sorter-site/">Bookmark Sorter website</a></p>
         </div>
-        <div class="education-card">
-          <div class="education-marker" aria-hidden="true"></div>
-          <div><h3>Thematic SAEK of Thessaloniki</h3><p>IT Applications Technician</p><span>October 2025 — Present</span></div>
+      </article>
+
+      <article class="project">
+        <a class="shot" href="https://adamflores.pythonanywhere.com/">
+          <img src="assets/chaos-familiar.webp" width="1040" height="740" loading="lazy" alt="Chaos Familiar showing ten summoned character cards">
+        </a>
+        <div>
+          <h3>Chaos Familiar</h3>
+          <p>A gacha-style character summoning game for story writing, with weighted rarity, a pity system, teams and a saved collection.</p>
+          <p class="stack">JavaScript in the browser, hosted on PythonAnywhere.</p>
+          <p class="links"><a href="https://adamflores.pythonanywhere.com/">Play Chaos Familiar</a><a href="https://github.com/AdamFlores1/ChaosFamiliar-Public">Public version code</a></p>
         </div>
-      </div>
+      </article>
     </section>
 
-    <section class="contact-section section-pad" id="contact">
-      <div class="container contact-panel">
-        <div class="contact-decor" aria-hidden="true"></div>
-        <div class="contact-content">
-          <p class="eyebrow"><span class="eyebrow-line"></span> 05 / CONTACT</p>
-          <h2>Have a project<br>in <span>mind?</span></h2>
-          <p>For opportunities, questions, or conversations about my work, feel free to get in touch.</p>
-          <a class="button button-primary" href="mailto:adamjohnflores@gmail.com">Send me an email <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="contact-aside">
-          <span class="aside-label">FIND ME ELSEWHERE</span>
-          <a href="https://github.com/AdamFlores1" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-          <a href="mailto:adamjohnflores@gmail.com">Email <span aria-hidden="true">↗</span></a>
-          <span class="aside-email">adamjohnflores@gmail.com</span>
-        </div>
-      </div>
+    <section aria-labelledby="more-title">
+      <h2 id="more-title">More projects</h2>
+      <ul class="more">
+        <li>
+          <h3>Leyborn</h3>
+          <p>A top-down action RPG made in Godot, with manual combat and companions. Pre-alpha.</p>
+          <p class="links"><a href="https://the-adam-flores.itch.io/leyborn">Play on itch.io</a></p>
+        </li>
+        <li>
+          <h3>Spotify Wallpaper Bridge</h3>
+          <p>Shows your Wallpaper Engine wallpaper behind Spotify on Windows. C# and TypeScript, early prototype.</p>
+          <p class="links"><a href="https://github.com/AdamFlores1/spotify-wallpaper-bridge">Wallpaper Bridge code</a></p>
+        </li>
+        <li>
+          <h3>Random File Viewer</h3>
+          <p>Reviews large media folders in random order and sends rejects to the Recycle Bin. Python and Flask.</p>
+          <p class="links"><a href="https://github.com/AdamFlores1/Random-File-Viewer">File Viewer code</a></p>
+        </li>
+        <li>
+          <h3>Aseprite build tools</h3>
+          <p>Scripts that build Aseprite on Windows with pinned, verified downloads. PowerShell and Docker.</p>
+          <p class="links"><a href="https://github.com/AdamFlores1/aseprite-windows-native-build">Native build</a><a href="https://github.com/AdamFlores1/aseprite-windows-docker-build">Docker build</a></p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <p>I'm studying to be an IT Applications Technician at Thematic SAEK of Thessaloniki, since October 2025. I mostly write Python and JavaScript, and I've used C#, GDScript and PowerShell in the projects above. I'm currently interested in application development and machine learning.</p>
+      <p>To talk about an internship, a job or one of these projects, write to <a href="mailto:adamjohnflores@gmail.com">adamjohnflores@gmail.com</a>.</p>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <a class="brand footer-brand" href="#top"><span class="brand-mark">A</span><span>adamflores<span class="brand-dot">.</span></span></a>
-      <span>Designed and built by Adam Flores.</span>
-      <span>© <span id="year">2026</span> Adam Flores</span>
-    </div>
-  </footer>
+  <footer class="wrap">Ioannis Floros</footer>
 </body>
 </html>

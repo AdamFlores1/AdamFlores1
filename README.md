@@ -2,7 +2,7 @@
 
 Software development student building practical applications, desktop tools, and automation.
 
-**Personal portfolio:** [adamflores1.github.io](https://adamflores1.github.io/)
+**Personal portfolio:** [adamflores1.github.io](https://adamflores1.github.io/AdamFlores1/)
 
 ## Selected work
 

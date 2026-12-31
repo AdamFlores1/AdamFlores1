@@ -1,6 +1,6 @@
 # Ioannis Floros
 
-Software development student building practical applications, desktop tools, and automation.
+Software development student building practical applications, desktop tools, and automations.
 
 **Personal portfolio:** [adamflores1.github.io](https://adamflores1.github.io/AdamFlores1/)
 
@@ -16,7 +16,7 @@ Software development student building practical applications, desktop tools, and
 
 ## Technologies
 
-Python · TypeScript · JavaScript · HTML / CSS · C# · GDScript · Flask · SQLite · FFmpeg · Godot · Docker · PowerShell · GitHub Actions
+Python · TypeScript · JavaScript · HTML / CSS · C# · GDScript · SQLite · Godot · Docker · 
 
 ## Education
 
